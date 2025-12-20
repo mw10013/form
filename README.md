@@ -1,3 +1,7 @@
+```
+pnpm -F @tanstack/form-example-react-tanstack-start dev
+```
+
 <div align="center">
   <img src="./media/header_form.png" >
 </div>
